@@ -1,0 +1,9 @@
+#Dependencies
+node_modules/
+
+#Enviorement Variables
+.env
+
+#Operating System Files
+.Ds_Store
+Thumbs.db
