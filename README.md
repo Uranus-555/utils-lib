@@ -10,7 +10,7 @@ This library currently includes:
 - **unique()** — Removes duplicate values from an array.
 - **groupBy()** — Groups array elements by a specified property.
 - **once()** — Ensures a function executes only once.
-- **memoized()** — Caches function results to avoid repeated calculations.
+- **memoize()** — Caches function results to avoid repeated calculations.
 - **pick()** — Creates a new object with selected properties.
 - **omit()** — Creates a new object excluding specified properties.
 - **deepClone()** — Creates a recursive copy of objects and arrays.
